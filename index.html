@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Dasar Dasar CSS</title>
+    <link rel="stylesheet" type="text/css" href="ical.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            font-size: 50px;
+            color: whitesmoke;
+            text-align: center;
+            background-color: #333;
+            padding: 20px;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+        .content-container {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .left-section {
+            flex: 1;
+            text-align: left;
+        }
+        .left-section p {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            margin-right: 10px;
+        }
+        .image-section {
+            flex: 0 0 auto;
+        }
+        .image-section img {
+            width: 600px;
+            height: 300px;
+            object-fit: cover;
+        }
+        .right-text {
+            flex: 1;
+            text-align: left;
+            margin-left: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1><b>THE GREATEST OF ALL TIME</b></h1>
+    <div class="content-container">
+        <div class="left-section">
+            <p>CRISTIANO RONALDO</p>
+            <div class="image-section">
+                <img src="CRISTIANO RONALDO.jpeg" alt="Cristiano Ronaldo" width="300" height="300">
+            </div>
+        </div>
+        <div class="right-text">
+            <p>Cristiano Ronaldo tumbuh dari keluarga sederhana di Madeira, Portugal, dan berjuang sejak kecil menghadapi berbagai kesulitan hidup. Ia dikenal karena etos kerja ekstrem—selalu berlatih lebih keras dari rekan setimnya, datang paling awal dan pulang paling akhir, serta menjaga disiplin pola makan dan kebugaran fisik yang ketat sepanjang kariernya.
+            Kerja keras dan ketekunan itulah yang membuat Ronaldo meraih lebih dari 33 trofi, 5 Ballon d'Or, rekor gol terbanyak di Liga Champions dan timnas Portugal, serta segudang penghargaan lain di banyak liga dunia. Semangat Ronaldo membuktikan bahwa bakat harus dipadukan dengan usaha maksimal dan pantang menyerah. Pesannya bagi banyak orang: “Kerja keras akan mengalahkan bakat jika bakat tidak bekerja keras”.</p>
+        </div>
+    </div>
+</body>
+</html>
